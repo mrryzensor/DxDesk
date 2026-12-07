@@ -2,9 +2,9 @@
   "repository": "https://github.com/rustdesk/rustdesk.git",
   "ref": "1.5.4",
   "version": "1.5.4",
-  "prerelease": true,
+  "prerelease": false,
   "release_commit": "244a2dc3e66453747902824b618f5a73dfd17d80",
   "source_ref": "1.5.4",
   "commit": "244a2dc3e66453747902824b618f5a73dfd17d80",
-  "synced_at": "2026-12-05T13:17:11.807400+00:00"
+  "synced_at": "2026-12-07T15:13:27.978183+00:00"
 }
