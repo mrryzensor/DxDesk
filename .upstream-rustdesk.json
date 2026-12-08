@@ -1,10 +1,10 @@
 {
   "repository": "https://github.com/rustdesk/rustdesk.git",
-  "ref": "1.5.4",
-  "version": "1.5.4",
-  "prerelease": false,
-  "release_commit": "244a2dc3e66453747902824b618f5a73dfd17d80",
-  "source_ref": "1.5.4",
-  "commit": "244a2dc3e66453747902824b618f5a73dfd17d80",
-  "synced_at": "2026-12-07T15:13:27.978183+00:00"
+  "ref": "1.5.5",
+  "version": "1.5.5",
+  "prerelease": true,
+  "release_commit": "c8fcee54fa301850cbe22190e0c2dc38ba4f67bf",
+  "source_ref": "1.5.5",
+  "commit": "c8fcee54fa301850cbe22190e0c2dc38ba4f67bf",
+  "synced_at": "2026-12-08T15:27:57.484888+00:00"
 }
